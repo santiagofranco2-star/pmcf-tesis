@@ -1,0 +1,49 @@
+{
+  "estructura": {
+    "G1 Fuentes locales": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "G2 Condiciones regionales y atmosféricas": [
+      "C4",
+      "C5"
+    ]
+  },
+  "criterios": {
+    "C1": "Densidad de vías",
+    "C2": "Proximidad a zonas industriales",
+    "C3": "Ausencia de cobertura vegetal",
+    "C4": "Quemas de biomasa regionales",
+    "C5": "Baja dispersión atmosférica"
+  },
+  "juicios_agregados": {
+    "P1": 1.4422,
+    "P2": 1.886,
+    "P3": 6.2573,
+    "P4": 4.0964,
+    "P5": 0.602
+  },
+  "pesos_grupos": {
+    "G1": 0.5905,
+    "G2": 0.4095
+  },
+  "pesos_locales": {
+    "C1": 0.5821,
+    "C2": 0.3311,
+    "C3": 0.0867,
+    "C4": 0.3758,
+    "C5": 0.6242
+  },
+  "pesos_globales": {
+    "C1": 0.3438,
+    "C2": 0.1956,
+    "C3": 0.0512,
+    "C4": 0.1539,
+    "C5": 0.2556
+  },
+  "RC_G1": 0.0043,
+  "n_expertos": 6,
+  "n_excluidos": 5,
+  "origen": "Media geométrica de los juicios individuales de expertos (AIJ)"
+}
